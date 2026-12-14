@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#171717">
+    <meta name="description" content="Project Eternal download statistics.">
+
+    <title>Eternal - Statistics</title>
+
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap"
+    rel="stylesheet">
+
+    <link rel="stylesheet" href="stats.css">
+
+    <script src="stats.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="nav-left">
+
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Eternal">
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="https://discord.gg/eMX4Hu7adE"
+                   target="_blank"
+                   rel="noopener noreferrer">DISCORD</a>
+            </nav>
+
+        </div>
+
+        <div class="nav-right">
+
+            <span class="username">
+                PROJECT ETERNAL
+            </span>
+
+            <a href="index.html" class="nav-download">
+                BACK
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main class="stats-page">
+
+        <section class="stats-container">
+
+            <span class="stats-label">
+                PROJECT ETERNAL
+            </span>
+
+            <h1>STATISTICS</h1>
+
+            <p class="stats-description">
+                Track the growth of the Eternal community.
+            </p>
+
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <span class="stat-title">
+                        TOTAL DOWNLOAD CLICKS
+                    </span>
+
+                    <span class="stat-number"
+                          id="totalDownloads">
+                        --
+                    </span>
+
+                    <span class="stat-footer">
+                        ALL TIME
+                    </span>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <span class="stat-title">
+                        TODAY'S DOWNLOAD CLICKS
+                    </span>
+
+                    <span class="stat-number"
+                          id="todayDownloads">
+                        --
+                    </span>
+
+                    <span class="stat-footer">
+                        LAST 24 HOURS BY CALENDAR DATE
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="connection-status">
+
+                <span class="status-indicator"></span>
+
+                <span id="connectionStatus">
+                    CONNECTING TO DATABASE...
+                </span>
+
+            </div>
+
+
+            <p class="last-update">
+                LAST UPDATE:
+                <span id="lastUpdate">--</span>
+            </p>
+
+            <button id="refreshButton">
+                REFRESH STATISTICS
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+
+        <span>
+            © 2026 PROJECT ETERNAL.
+        </span>
+
+        <span>
+            WEBSITE BY SYMPHONY - LAUNCHER BY THEUS.
+        </span>
+
+    </footer>
+
+</body>
+</html>
